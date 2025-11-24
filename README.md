@@ -24,6 +24,7 @@ cd lyrics-ideas-platform
 ```sh
 npm install
 ```
+This installs Express for the web framework and sqlite3 for database integration.
 
 ### Usage
 To compile the TypeScript project, run:
